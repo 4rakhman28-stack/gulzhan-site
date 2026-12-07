@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Гульжан · gulzhan_potok</title>
+<meta name="description" content="Гульжан — личная страница. Instagram: @gulzhan_potok">
+<meta property="og:image" content="img/3.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f1;--ink:#2b2320;--rose:#c9707a;--rose2:#e8a3a0;--muted:#8a7a72}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,sans-serif;background:var(--bg);color:var(--ink);font-weight:300;line-height:1.7}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:500}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:rgba(251,246,241,.85);backdrop-filter:blur(10px)}
+nav .logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600}
+nav a.l{margin-left:24px;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+nav a.l:hover{color:var(--rose)}
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5vw;padding:110px 6vw 60px}
+.hero small{letter-spacing:.3em;text-transform:uppercase;color:var(--rose);font-size:12px}
+.hero h1{font-size:clamp(52px,8vw,110px);line-height:1;margin:14px 0 20px}
+.hero h1 em{color:var(--rose)}
+.hero p{max-width:440px;color:var(--muted);font-size:17px;margin-bottom:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 34px;border-radius:50px;background:linear-gradient(135deg,#f58529,#dd2a7b 50%,#8134af);color:#fff;font-weight:500;font-size:14px;letter-spacing:.08em;box-shadow:0 10px 30px rgba(221,42,123,.3);transition:.3s}
+.btn:hover{transform:translateY(-3px)}
+.btn svg{width:20px;height:20px}
+.photo{position:relative;justify-self:center;width:min(100%,460px)}
+.photo img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:220px 220px 24px 24px;box-shadow:0 30px 60px rgba(120,60,60,.25)}
+.photo:before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:1px solid var(--rose2);border-radius:230px 230px 30px 30px;z-index:-1}
+section{padding:90px 6vw}
+h2{font-size:clamp(36px,5vw,56px);text-align:center;margin-bottom:12px}
+.sub{text-align:center;color:var(--muted);margin-bottom:50px}
+.about{max-width:760px;margin:auto;text-align:center;font-size:18px}
+.gallery{columns:3 260px;column-gap:16px;max-width:1100px;margin:auto}
+.gallery img{width:100%;margin-bottom:16px;border-radius:16px;display:block;cursor:zoom-in;transition:.4s}
+.gallery img:hover{transform:scale(1.02);box-shadow:0 14px 34px rgba(0,0,0,.2)}
+.contact{background:var(--ink);color:#fbf6f1;text-align:center}
+.contact .sub{color:#c8b8ae}
+.handle{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,5vw,48px);margin-bottom:26px;display:block;color:var(--rose2)}
+footer{text-align:center;padding:24px;font-size:12px;color:var(--muted)}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:50;cursor:zoom-out}
+#lb img{max-width:92vw;max-height:92vh;border-radius:8px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center;padding-top:90px}.hero p{margin:0 auto 30px}.photo{order:-1;width:min(80%,360px)}nav a.l{display:none}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#top">Гульжан</a><div><a class="l" href="#about">Обо мне</a><a class="l" href="#gallery">Фото</a><a class="l" href="#contact">Контакты</a></div></nav>
+
+<header class="hero" id="top">
+  <div>
+    <small>личная страница</small>
+    <h1>Гульжан<br><em>Potok</em></h1>
+    <p>Путешествия, красота и вдохновение каждый день. Присоединяйтесь ко мне в Instagram!</p>
+    <a class="btn" href="https://instagram.com/gulzhan_potok" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      @gulzhan_potok
+    </a>
+  </div>
+  <div class="photo"><img src="img/3.jpg" alt="Гульжан"></div>
+</header>
+
+<section id="about">
+  <h2>Обо мне</h2>
+  <p class="sub">познакомимся?</p>
+  <p class="about">Я Гульжан. Люблю жизнь, яркие места и красивые моменты — и делюсь ими в своём Instagram. Заглядывайте в гости, подписывайтесь и пишите в директ!</p>
+</section>
+
+<section id="gallery">
+  <h2>Моменты</h2>
+  <p class="sub">немного кадров из моей жизни</p>
+  <div class="gallery">
+    <img src="img/6.jpg" alt=""><img src="img/2.jpg" alt=""><img src="img/5.jpg" alt="">
+    <img src="img/4.jpg" alt=""><img src="img/1.jpg" alt=""><img src="img/8.jpg" alt="">
+    <img src="img/7.jpg" alt=""><img src="img/9.jpg" alt="">
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Давайте на связи</h2>
+  <p class="sub">Больше фото и историй — в Instagram</p>
+  <a class="handle" href="https://instagram.com/gulzhan_potok" target="_blank" rel="noopener">@gulzhan_potok</a>
+  <a class="btn" href="https://instagram.com/gulzhan_potok" target="_blank" rel="noopener">Подписаться</a>
+</section>
+
+<footer>© 2026 Гульжан · gulzhan_potok</footer>
+
+<div id="lb"><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('.gallery img').forEach(i=>i.onclick=()=>{li.src=i.src;lb.style.display='flex'});
+lb.onclick=()=>lb.style.display='none';
+</script>
+</body>
+</html>
